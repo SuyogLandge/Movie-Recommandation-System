@@ -1,0 +1,291 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #090b13;
+    color: #ffffff;
+    min-height: 100vh;
+}
+
+.navbar {
+    height: 75px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #202333;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    letter-spacing: -1px;
+}
+
+.logo span {
+    color: #a78bfa;
+}
+
+.nav-label {
+    font-size: 11px;
+    color: #9298aa;
+    letter-spacing: 2px;
+}
+
+main {
+    max-width: 1150px;
+    margin: auto;
+    padding: 60px 25px;
+}
+
+.hero {
+    text-align: center;
+    padding: 45px 0 65px;
+}
+
+.tagline {
+    color: #a78bfa;
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 7vw, 72px);
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #a78bfa;
+}
+
+.subtitle {
+    color: #a0a6b8;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 550px;
+    margin: auto;
+}
+
+.search-container {
+    max-width: 750px;
+    margin: 40px auto 0;
+    padding: 22px;
+    background: #131725;
+    border: 1px solid #292e42;
+    border-radius: 15px;
+}
+
+.search-tabs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.tab {
+    flex: 1;
+    padding: 13px 8px;
+    border: 1px solid #34394e;
+    background: transparent;
+    color: #a0a6b8;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.tab.active {
+    background: #8b5cf6;
+    border-color: #8b5cf6;
+    color: white;
+}
+
+#searchForm {
+    display: flex;
+    gap: 10px;
+}
+
+#searchInput {
+    flex: 1;
+    min-width: 0;
+    padding: 16px;
+    border: 1px solid #34394e;
+    background: #090d19;
+    color: white;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+}
+
+#searchInput:focus {
+    border-color: #a78bfa;
+}
+
+#searchButton {
+    padding: 0 22px;
+    background: #8b5cf6;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#searchButton:hover {
+    background: #7544e8;
+}
+
+#searchButton:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+.search-hint {
+    text-align: left;
+    color: #777f94;
+    font-size: 12px;
+    margin-top: 14px;
+}
+
+.results-section {
+    padding-top: 35px;
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+.section-heading h2 {
+    font-size: 28px;
+}
+
+#resultCount {
+    color: #a78bfa;
+    font-size: 13px;
+}
+
+.status {
+    padding: 20px;
+    text-align: center;
+    color: #a0a6b8;
+    background: #131725;
+    border: 1px solid #292e42;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.status.error {
+    color: #ff9999;
+}
+
+.movie-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.movie-card {
+    background: #131725;
+    border: 1px solid #292e42;
+    border-radius: 12px;
+    padding: 22px;
+    transition: 0.2s;
+}
+
+.movie-card:hover {
+    transform: translateY(-4px);
+    border-color: #8b5cf6;
+}
+
+.movie-number {
+    color: #a78bfa;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.movie-card h3 {
+    font-size: 19px;
+    margin-bottom: 14px;
+    line-height: 1.4;
+}
+
+.movie-id {
+    color: #9298aa;
+    font-size: 12px;
+    margin-bottom: 18px;
+}
+
+.distance-label {
+    color: #9298aa;
+    font-size: 12px;
+}
+
+.distance {
+    color: #c4b5fd;
+    font-size: 17px;
+    font-weight: bold;
+    margin-top: 6px;
+}
+
+footer {
+    text-align: center;
+    border-top: 1px solid #202333;
+    padding: 30px 15px;
+    color: #777f94;
+    font-size: 12px;
+    line-height: 2;
+}
+
+footer .logo {
+    color: white;
+    margin-bottom: 10px;
+}
+
+@media (max-width: 750px) {
+
+    .movie-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .nav-label {
+        display: none;
+    }
+
+    .hero {
+        padding-top: 25px;
+    }
+}
+
+@media (max-width: 500px) {
+
+    main {
+        padding: 35px 15px;
+    }
+
+    .search-tabs {
+        flex-direction: column;
+    }
+
+    #searchForm {
+        flex-direction: column;
+    }
+
+    #searchButton {
+        padding: 15px;
+    }
+
+    .movie-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading h2 {
+        font-size: 22px;
+    }
+}

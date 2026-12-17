@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineMatch | Movie Recommendations</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+    <div class="logo">Cine<span>Match</span></div>
+    <div class="nav-label">MOVIE RECOMMENDATION SYSTEM</div>
+</header>
+
+<main>
+
+    <section class="hero">
+        <p class="tagline">YOUR PERSONAL MOVIE DISCOVERY ENGINE</p>
+
+        <h1>Discover Movies<br>
+            <span>You'll Love.</span>
+        </h1>
+
+        <p class="subtitle">
+            Find your next favourite movie using intelligent
+            content-based recommendations.
+        </p>
+
+        <div class="search-container">
+
+            <div class="search-tabs">
+                <button class="tab active" data-mode="description">
+                    Search by Description
+                </button>
+
+                <button class="tab" data-mode="title">
+                    Search by Movie Title
+                </button>
+            </div>
+
+            <form id="searchForm">
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Describe a movie you want to watch..."
+                    required
+                >
+
+                <button type="submit" id="searchButton">
+                    Find Movies
+                </button>
+
+            </form>
+
+            <p class="search-hint" id="searchHint">
+                Example: space adventure alien planet
+            </p>
+
+        </div>
+    </section>
+
+    <section class="results-section">
+
+        <div class="section-heading">
+            <div>
+                <p class="tagline">PERSONALIZED FOR YOU</p>
+                <h2>Recommended Movies</h2>
+            </div>
+
+            <span id="resultCount">0 Movies</span>
+        </div>
+
+        <div id="status" class="status">
+            Enter a description or movie title to discover movies.
+        </div>
+
+        <div id="results" class="movie-grid"></div>
+
+    </section>
+
+</main>
+
+<footer>
+    <div class="logo">Cine<span>Match</span></div>
+    <p>Powered by TF-IDF and HNSW Similarity Search</p>
+    <p>Movie Recommendation System | MCA Project</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
